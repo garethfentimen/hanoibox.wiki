@@ -1,0 +1,7 @@
+Welcome to the hanoibox wiki!
+
+I will attempt to keep track of the architectural decisions here.
+
+Server-side: NodeJS using the ExpressJS framework, NPM package manager.
+
+Client-side: AngularJS 1.x, JSPM package manager including the use of systemJS. This means that all scripts are automatically transpiled when working on them locally. A build package must be produced before deploying.
