@@ -9,3 +9,5 @@ Client-side: AngularJS 1.x, JSPM package manager including the use of systemJS. 
 Both client-side and server-side are transpiled to ES5 from JavaScript2015 using Babel.
 
 https://mongolab.com/login/
+
+http://hanoibox.azurewebsites.net/sysadmin/
