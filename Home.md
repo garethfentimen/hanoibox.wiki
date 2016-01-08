@@ -8,6 +8,8 @@ Client-side: AngularJS 1.x, JSPM package manager including the use of systemJS. 
 
 Both client-side and server-side are transpiled to ES5 from JavaScript2015 using Babel.
 
+Client side JS Unit testing with Jasmine using the Karma Test-Runner. Server side is purely headless Jasmine.
+
 https://mongolab.com/login/
 
 http://hanoibox.azurewebsites.net/sysadmin/
