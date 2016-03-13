@@ -1,4 +1,5 @@
-The act of merging the develop branch into master will cause the production site to be updated!
+Please note: The act of merging the develop branch into master will cause the production site to be updated!
+
 Before merging a stable develop branch into master please do the following:
 
 + Run test.ps1 confirming that all unit tests are passing - (should automate)
