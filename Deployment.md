@@ -10,4 +10,4 @@ Before merging a stable develop branch into master please do the following:
 
 Fingers crossed! If it goes wrong this KUDU diagnostic screen is the best: https://hanoibox.scm.azurewebsites.net
 
-Try Tools -> Log Stream
+Try Tools -> Diagnostic Dump
