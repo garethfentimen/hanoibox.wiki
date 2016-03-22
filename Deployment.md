@@ -8,4 +8,6 @@ Before merging a stable develop branch into master please do the following:
 + Run the JSPM bundle-sfx tool. This is done by running the build.ps1 file in the sysadmin area.
 + Run gulp css and gulp fonts depending on whether these have changed.
 
-Fingers crossed!
+Fingers crossed! If it goes wrong this KUDU diagnostic screen is the best: https://hanoibox.scm.azurewebsites.net
+
+Try Tools -> Log Stream
