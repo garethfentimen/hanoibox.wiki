@@ -6,4 +6,5 @@ Source Control:
 
 Once cloned from github run in CMD:
 - npm install jspm -g
-- npm install karma-cli -g
+- npm install
+- jspm install
