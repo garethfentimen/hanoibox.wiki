@@ -8,3 +8,4 @@ Once cloned from github run in CMD:
 - npm install jspm -g
 - npm install
 - jspm install
+- npm start
