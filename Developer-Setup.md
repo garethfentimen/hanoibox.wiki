@@ -7,6 +7,7 @@ Once cloned from github run in CMD:
 - npm install
 - jspm install
 - npm start
+- http://localhost:8080/
 
 Useful software (optional):
 - https://sourceforge.net/projects/conemu/
