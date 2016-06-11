@@ -1,1 +1,12 @@
-https://youtu.be/iukBMY4apvI
+Express and NodeJS
+- http://www.tutorialspoint.com/nodejs/nodejs_express_framework.htm
+
+Express Web API
+- https://scotch.io/tutorials/build-a-restful-api-using-node-and-express-4
+
+JSPM
+- http://jspm.io/
+- https://youtu.be/iukBMY4apvI
+
+Karma
+- https://karma-runner.github.io/0.13/index.html
