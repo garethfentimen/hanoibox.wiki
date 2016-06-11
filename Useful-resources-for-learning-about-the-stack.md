@@ -13,3 +13,7 @@ JSPM
 
 Karma
 - https://karma-runner.github.io/0.13/index.html
+
+Frontend Frameworks
+- https://angularjs.org/ Note: we are using V1.5
+- http://getbootstrap.com/css/
