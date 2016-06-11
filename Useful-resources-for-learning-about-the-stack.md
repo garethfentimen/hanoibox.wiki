@@ -1,3 +1,6 @@
+Source Control
+- http://nvie.com/posts/a-successful-git-branching-model/
+
 Express and NodeJS
 - http://www.tutorialspoint.com/nodejs/nodejs_express_framework.htm
 
